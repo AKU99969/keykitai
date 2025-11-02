@@ -1,0 +1,7 @@
+{
+  "name": "KeykitAI: Advanced AI Assistant",
+  "description": "A sophisticated, multi-modal AI assistant powered by Gemini. Engage in text-based conversations, generate and edit images, create videos from prompts, have real-time voice chats with the Live API, and get up-to-date information with Search and Maps grounding.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
